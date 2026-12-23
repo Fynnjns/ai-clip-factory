@@ -1,0 +1,77 @@
+.env
+.venv/
+__pycache__/
+videos/
+transcripts/
+
+frames/
+visual_reports/
+edit_plans/
+highlights/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+client_secret*.json
+token*.json
+cookies*.txt
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE and macOS
+.idea/
+.vscode/
+.DS_Store
+
+# Video files
+videos/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+
+# Audio files
+*.mp3
+*.wav
+*.m4a
+
+# Generated pipeline data
+database/
+edit_plans/
+frames/
+highlights/
+pipeline_runs/
+transcripts/
+visual_reports/
+
+# AI models
+*.safetensors
+*.pt
+*.onnx
+*.bin
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+
+# Backup files
+*.bak
+*.backup
+*.old
