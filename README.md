@@ -37,6 +37,40 @@ flowchart TD
 | [Production workflow](workflows/ai-clip-factory-production.json) | Check API health, start a job and poll for completion |
 | [Publishing workflow](workflows/ai-clip-factory-publishing.json) | Register clips, submit review information and request uploads |
 
+## n8n Automation Workflows
+
+### 01 – Video Production Workflow
+
+Automates the video production process, from submitting a YouTube URL to generating ready-to-publish vertical clips.
+
+- Automated API health checks
+- AI-powered video production
+- Asynchronous job monitoring
+- Error handling and timeout management
+- Automatic publishing workflow integration
+
+![Video Production Workflow](docs/screenshots/production-workflow.png)
+
+[View Production Workflow JSON](workflows/ai-clip-factory-production.json)
+
+---
+
+### 02 – Social Media Publishing Workflow
+
+Automates multi-platform content distribution through a centralized publishing pipeline.
+
+- YouTube and Instagram integration
+- Clip registration and upload reservation
+- Publishing rights review
+- Duplicate upload protection
+- Upload tracking and error handling
+
+![Social Media Publishing Workflow](docs/screenshots/publishing-workflow.png)
+
+[View Publishing Workflow JSON](workflows/ai-clip-factory-publishing.json)
+
+---
+
 ## Local setup
 
 The original development environment uses macOS on Apple Silicon, Python 3.12 and MLX Whisper. Other platforms may require a different transcription backend. Install FFmpeg and yt-dlp and make both commands available in your shell. Install n8n separately to run the workflows.
